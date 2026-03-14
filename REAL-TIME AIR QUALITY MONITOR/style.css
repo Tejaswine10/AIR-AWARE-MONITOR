@@ -1,0 +1,205 @@
+/* -------- GLOBAL -------- */
+*{
+box-sizing: border-box;
+}
+
+body{
+font-family:"Segoe UI", Arial, sans-serif;
+text-align:center;
+margin:0;
+padding:0;
+height:100vh;
+
+background:url("background.png") center/cover no-repeat fixed;
+transition:0.4s;
+}
+
+/* Title */
+h1{
+margin-top:25px;
+color:#1f2d3d;
+letter-spacing:1px;
+}
+
+/* -------- WEATHER CARD -------- */
+.weather-box{
+width:350px;
+background:white;
+margin:25px auto;
+padding:20px;
+border-radius:18px;
+box-shadow:0 10px 25px rgba(0,0,0,0.18);
+transition:0.4s;
+}
+
+.weather-box h2{
+font-size:40px;
+margin:10px 0;
+}
+
+#weather-icon{
+width:95px;
+margin:10px 0;
+}
+
+#condition{
+font-size:20px;
+font-weight:bold;
+color:#2c3e50;
+}
+
+/* -------- AQI CARD -------- */
+#aqi-card{
+width:350px;
+margin:20px auto;
+padding:22px;
+border-radius:22px;
+color:white;
+font-size:18px;
+box-shadow:0 12px 25px rgba(0,0,0,0.25);
+transition:0.5s;
+}
+
+#aqi-value{
+font-size:42px;
+font-weight:bold;
+}
+
+#risk-level{
+font-size:24px;
+font-weight:bold;
+margin-top:10px;
+}
+
+#health-advice{
+margin-top:8px;
+font-size:15px;
+}
+
+/* -------- ALERT BOX -------- */
+#alertBox{
+margin:20px auto;
+width:350px;
+padding:15px;
+border-radius:12px;
+font-weight:bold;
+font-size:17px;
+box-shadow:0 5px 12px rgba(0,0,0,0.15);
+}
+
+/* -------- BUTTONS -------- */
+button{
+padding:10px 16px;
+border:none;
+border-radius:8px;
+margin:8px;
+background:#3498db;
+color:white;
+font-weight:bold;
+cursor:pointer;
+transition:0.25s;
+}
+
+button:hover{
+background:#21618c;
+transform:scale(1.05);
+}
+
+/* Inputs */
+input,select{
+padding:10px;
+margin:6px;
+border-radius:6px;
+border:1px solid #ccc;
+outline:none;
+font-size:14px;
+}
+
+/* -------- MAP -------- */
+#map{
+height:420px;
+width:90%;
+margin:30px auto;
+border-radius:18px;
+overflow:hidden;
+box-shadow:0 12px 25px rgba(0,0,0,0.25);
+}
+
+/* -------- DARK MODE -------- */
+.dark{
+background:#070707;
+color:white;
+}
+
+.dark h1{
+color:#f1f1f1;
+}
+
+.dark .weather-box{
+background:#1e1e1e;
+color:white;
+}
+
+.dark #condition{
+color:#f1f1f1;
+}
+
+.dark input,
+.dark select{
+background:#2a2a2a;
+color:white;
+border:1px solid #555;
+}
+
+.dark button{
+background:#2980b9;
+}
+
+.dark button:hover{
+    background:#1f618d;
+}
+.tagline{
+    font-size:22px;
+    color:#25a819;
+    margin-top:30px;
+    margin-bottom:10px;
+    letter-spacing:1px;
+    font-weight:600;
+}
+
+.dark .tagline{
+    color:#f1f1f1;
+}
+h1{
+    margin-top: 10px;
+}
+.hospital-btn{
+    background:#3498db;
+    color:white;
+    border:none;
+    padding:12px 18px;
+    border-radius:8px;
+    font-size:15px;
+    cursor:pointer;
+    margin-top:15px;
+}
+
+.hospital-btn:hover{
+    background:#68a1c7;
+}
+.city-title{
+    font-size:26px;        /* increases size */
+    font-weight:bold;      /* makes bold */
+    color:#2c3e50;
+    margin-top:25px;
+    letter-spacing:1px;
+}
+.weather-box,
+#aqi-card{
+background: rgba(255,255,255,0.2);
+backdrop-filter: blur(10px);
+}
+html,body{
+height:100%;
+margin:0;
+}
